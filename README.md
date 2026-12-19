@@ -1,5 +1,8 @@
 # Weekly Reset Badge · 周额度倒计时
 
+**Know your limits. Master your time.**<br>
+了解你的额度，掌握你的时间。
+
 **周额度还剩 30%，是该省着用，还是可以放心开一个大任务？** 还要看离重置剩多久。这个 Windows 小标签把时间放在 ChatGPT / Codex 窗口左下角，方便与原有额度圈一起看。
 
 > ◔　剩 2天6小时　　鼠标悬停可看具体时间和本周期的剩余时间比例。
